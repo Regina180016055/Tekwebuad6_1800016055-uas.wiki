@@ -128,3 +128,22 @@ tidak ditambahkan css
 ![Screenshot (222)](https://user-images.githubusercontent.com/62317330/88740791-430dc000-d168-11ea-91e3-9e0282cfbdba.png)
 
 ### C. Koneksi Project dengan Rest Api
+1. Pindahkan file rest api yang telah kita buat kedalam xampp/htdoct dan ubah namanya dengan rest-apii
+![Screenshot (226)](https://user-images.githubusercontent.com/62317330/88742377-3ee3a180-d16c-11ea-86d9-3c5dd16b8a55.png)
+
+2. Aktifkan xampp
+![Screenshot (227)](https://user-images.githubusercontent.com/62317330/88742509-9b46c100-d16c-11ea-9ae3-dd6d9afc28a3.png)
+
+3. Membuat service
+![Screenshot (221)](https://user-images.githubusercontent.com/62317330/88740712-1b1e5c80-d168-11ea-958e-82efa0fec19b.png)
+
+4. Menambahkan kodingan pada api.service.ts, sehingga menjadi seperti berikut : 
+![Screenshot (228)](https://user-images.githubusercontent.com/62317330/88742708-10b29180-d16d-11ea-8d1c-329c0a322884.png)
+
+5. Kemudian buka localhost dan buka fitur pengembangan kemudian buka network untuk melihat database yang terkoneksi
+![Screenshot (229)](https://user-images.githubusercontent.com/62317330/88743035-e6150880-d16d-11ea-9148-fe5cab7aa60f.png)
+
+### D. Hasil Pengerjaan
+![image](https://user-images.githubusercontent.com/62317330/88743419-dc3fd500-d16e-11ea-8f8c-5d9012d1b7dc.png)
+
+![image](https://user-images.githubusercontent.com/62317330/88743457-f4175900-d16e-11ea-8e9e-39461fed8e85.png)
