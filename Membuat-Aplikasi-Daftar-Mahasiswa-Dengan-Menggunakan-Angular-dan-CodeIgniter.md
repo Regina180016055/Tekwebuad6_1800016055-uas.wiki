@@ -144,6 +144,20 @@ tidak ditambahkan css
 ![Screenshot (229)](https://user-images.githubusercontent.com/62317330/88743035-e6150880-d16d-11ea-9148-fe5cab7aa60f.png)
 
 ### D. Hasil Pengerjaan
+- Login
 ![image](https://user-images.githubusercontent.com/62317330/88743419-dc3fd500-d16e-11ea-8f8c-5d9012d1b7dc.png)
 
-![image](https://user-images.githubusercontent.com/62317330/88743457-f4175900-d16e-11ea-8e9e-39461fed8e85.png)
+- Berhasil Login
+![todo](https://user-images.githubusercontent.com/62317330/88752066-92191c80-d18b-11ea-8e88-6ccf56dbece1.png)
+
+- Tambah
+![image](https://user-images.githubusercontent.com/62317330/88752428-706c6500-d18c-11ea-8e07-d33fb1e0c182.png)
+
+Setelah penambahan data : 
+![hasil tambah](https://user-images.githubusercontent.com/62317330/88752603-ed97da00-d18c-11ea-9151-28e9d099bbba.png)
+
+- Edit
+![edit](https://user-images.githubusercontent.com/62317330/88753702-7879d400-d18f-11ea-90e7-5f4ea45ad932.png)
+
+- Hapus
+![fix](https://user-images.githubusercontent.com/62317330/88753711-80397880-d18f-11ea-92c1-2418972c2592.png)
