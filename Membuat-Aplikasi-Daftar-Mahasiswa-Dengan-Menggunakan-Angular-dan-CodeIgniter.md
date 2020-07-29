@@ -2,16 +2,17 @@
 **Nim : 1800016055**
 **Kelas : B**
 
-# Cara Membuat Aplikasi Daftar Mahasiswa Dengan Menggunakan Angular Dan CodeIgniter Sebagai Rest Api
-Tugas kali ini adalah tugas uas yang harus membuat suatu aplikasi atau project sederhana yang mengandung CRUD dan dapat terhubung dengan halaman login yang telah dibuat. CodeIgniter untuk project saat ini digunakan membuat Rest Api yang berfungsi untuk komunikasi dengan database yang akan dibuat.
+# Cara Membuat Aplikasi Daftar Mahasiswa Dengan Menggunakan Angular Dan CodeIgniter 4 Sebagai Rest Api
+Tugas kali ini adalah tugas uas yang harus membuat suatu aplikasi atau project sederhana yang mengandung CRUD dan dapat terhubung dengan halaman login yang telah dibuat. CodeIgniter untuk project saat ini digunakan membuat Rest Api yang berfungsi untuk komunikasi dengan database yang akan dibuat. Nah tanpa basa basi lagi langsung aja kita mulai eksekusinya 💯 
 
-## Persiapan
+## Persiapan 
+Apapun yang kita kerjakan pasti ada persiapannya kan, nah sekarang persiapan kita dalam membuat project ini adalah : 🥇 
 1. Download CodeIgniter 4
 2. Menyiapkan Angular
 3. Menyiapkan aplikasi untuk membuat database
 4. menyiapkan xampp
 
-## Langkah Pembuatan
+## Langkah Pembuatan 👍 
 ### A. Membuat Rest Api Menggunakan CodeIgniter 4
 1. Menyiapkan codeigniter 4 serta menjalankannya php spark serve
 ![image](https://user-images.githubusercontent.com/62317330/88730010-4e102280-d15f-11ea-8fed-49747e2a5546.png)
@@ -145,19 +146,28 @@ tidak ditambahkan css
 
 ### D. Hasil Pengerjaan
 - Login
+
 ![image](https://user-images.githubusercontent.com/62317330/88743419-dc3fd500-d16e-11ea-8f8c-5d9012d1b7dc.png)
 
 - Berhasil Login
+
 ![todo](https://user-images.githubusercontent.com/62317330/88752066-92191c80-d18b-11ea-8e88-6ccf56dbece1.png)
 
 - Tambah
+
 ![image](https://user-images.githubusercontent.com/62317330/88752428-706c6500-d18c-11ea-8e07-d33fb1e0c182.png)
 
 Setelah penambahan data : 
+
 ![hasil tambah](https://user-images.githubusercontent.com/62317330/88752603-ed97da00-d18c-11ea-9151-28e9d099bbba.png)
 
 - Edit
-![edit](https://user-images.githubusercontent.com/62317330/88753702-7879d400-d18f-11ea-90e7-5f4ea45ad932.png)
+
+![image](https://user-images.githubusercontent.com/62317330/88753824-dad2d480-d18f-11ea-96c9-79821c8f31de.png)
 
 - Hapus
+
 ![fix](https://user-images.githubusercontent.com/62317330/88753711-80397880-d18f-11ea-92c1-2418972c2592.png)
+
+### E. Penutup
+Terima kasih untuk dosen dan asisten praktikum yang telah sabar mengajarkan kami sehingga dapat membuat project ini dengan baik. Semoga menjadi berkah dan menjadi ladang pahala. Semoga project ini dapat mendadi bermanfaat bagi semua 👍 
